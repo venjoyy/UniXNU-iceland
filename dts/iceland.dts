@@ -157,10 +157,10 @@
 	};
 };
 
-&ufsphy_mem {
+&ufs {
 	status = "okay";
 };
 
-&ufshc {
+&ufsphy {
 	status = "okay";
 };
