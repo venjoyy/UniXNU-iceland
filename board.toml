@@ -112,6 +112,11 @@ vmm-present = 1
 [adt.chosen.u32]
 kernel-ctrr-to-be-enabled = 0
 
+[bootimg.image]
+header_version = 4
+embed_ramdisk_in_kernel = true
+ramdisk_compression = "uefi-chunks"
+
 [payload]
 volume = "ICELANDESP"
 size_mib = 200
