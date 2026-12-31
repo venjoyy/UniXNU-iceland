@@ -169,6 +169,7 @@ kernel_args = [
   "wifi=2",
   "bt=2",
   "opd2513-ufs-test=0",
+  "vm_compression_limit=720896",
 ]
 
 [payload.adt]
