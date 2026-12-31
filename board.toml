@@ -184,7 +184,7 @@ kernel_args = [
   "apfs-boot-shim=1",
   "cs-lazy=1",
   "boot-payload-release=1",
-  "vm_compression_limit=720896",
+  "vm_compression_limit=655360",
 ]
 
 [payload.adt]
